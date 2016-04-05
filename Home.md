@@ -2,12 +2,12 @@
 
 Easy button modifications
 
-[[button.png]]
+[[images/button.png]]
 
 Arduino connections
 
-[[arduino.png]]
+[[images/arduino.png]]
 
 Amplifier connections
 
-[[amp.png]]
+[[images/amp.png]]
